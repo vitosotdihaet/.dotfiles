@@ -1,7 +1,10 @@
 copy: copy-tmux
+paste: paste-tmux 
 
 copy-tmux:
 	cp -f ~/.tmux.conf .
 
-save-tmux:
+paste-tmux:
 	cp -f .tmux.conf ~/.tmux.conf
+
+
